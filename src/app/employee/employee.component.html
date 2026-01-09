@@ -1,0 +1,16 @@
+<h2>Employee Management</h2>
+
+<input placeholder="Name" [(ngModel)]="employee.name">
+<input placeholder="Email" [(ngModel)]="employee.email">
+<input placeholder="Department" [(ngModel)]="employee.department">
+
+<button (click)="save()">Save</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let emp of employees">
+    {{ emp.name }} | {{ emp.email }} | {{ emp.department }}
+    <button (click)="delete(emp.id!)">Delete</button>
+  </li>
+</ul>
